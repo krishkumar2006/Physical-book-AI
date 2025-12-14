@@ -1,55 +1,59 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+- Version change: N/A (initial constitution) → v1.0.0
+- Added sections: Vision, Core Principles (6 principles), Success Criteria, Constraints, Stakeholders, Brand Voice
+- Templates requiring updates: N/A (initial constitution)
+- Follow-up TODOs: None
+-->
+
+# Physical AI Book Constitution
+
+## Vision
+Democratize physical artificial intelligence by providing a comprehensive, accessible educational resource that bridges the gap between theoretical AI concepts and their real-world physical implementations. Our book empowers readers to understand, design, and deploy AI systems that interact meaningfully with the physical world.
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Hands-On Learning First
+Every concept must be accompanied by practical examples, exercises, or demonstrations that allow readers to engage directly with Physical AI concepts. Theory alone is insufficient; readers must experience the tangible aspects of AI systems integrated with physical environments.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Beginner-to-Intermediate Accessibility
+Content must be structured to accommodate beginners while providing depth for intermediate learners. Complex topics should be broken down into digestible components with clear prerequisites, building understanding progressively without overwhelming newcomers.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Practical Application over Abstract Theory (NON-NEGOTIABLE)
+All theoretical content must connect to real-world applications. Every algorithm, technique, or concept must be grounded in examples showing how it applies to physical systems, robots, sensors, or tangible AI implementations.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Docusaurus Documentation Excellence
+Leverage Docusaurus framework capabilities to provide an exceptional reading experience. Content must be well-structured, searchable, interlinked, and accessible across devices. Follow Docusaurus best practices for navigation, content organization, and user experience.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Integration-Focused Approach
+Emphasize how different Physical AI components work together. Content must highlight the connections between perception, decision-making, and action in physical systems, demonstrating integrated solutions rather than isolated techniques.
 
-### [PRINCIPLE_6_NAME]
+### VI. Experimentation and Reproducibility
+All examples, code snippets, and demonstrations must be reproducible by readers. Provide sufficient detail, configurations, and resources to enable readers to replicate experiments and build on provided examples.
 
+## Success Criteria
+- Readers successfully implement at least 80% of the hands-on exercises
+- Positive feedback from both beginner and intermediate audiences
+- High engagement with Docusaurus-based interactive elements
+- Demonstrated ability to apply learned concepts to novel problems
+- Low support queries for unclear or non-reproducible examples
 
-[PRINCIPLE__DESCRIPTION]
+## Constraints
+- Content must be accessible to readers with basic programming knowledge (Python preferred)
+- All examples must work with commonly available hardware or simulation environments
+- Maintained documentation with regular updates to reflect advances in Physical AI
+- Docusaurus-based presentation must maintain consistent branding and user experience
+- Limited to 500 pages to maintain focus and accessibility
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Stakeholders
+- Primary: Beginners and intermediate practitioners interested in Physical AI
+- Secondary: Educators teaching robotics, computer vision, or embodied AI courses
+- Tertiary: Researchers looking to understand practical Physical AI implementations
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Brand Voice
+Approachable and encouraging, balancing technical precision with accessibility. Use clear, jargon-free language when possible, with gentle introductions to necessary technical terminology. Maintain an enthusiastic tone about the possibilities of Physical AI while respecting the complexity of the subject matter.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+This constitution guides all Physical AI book content decisions. Any major content changes must align with these principles. Amendments require documentation of the changes, approval by the editorial team, and a clear migration plan for affected content.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: v1.0.0 | **Ratified**: 2025-01-01 | **Last Amended**: 2025-12-14
